@@ -1,0 +1,21 @@
+# --- Agent & AI Core ---
+smolagents>=1.0.0
+huggingface_hub
+python-dotenv
+litellm
+
+# --- Backend (FastAPI) ---
+fastapi
+uvicorn[standard]
+requests
+
+# --- Frontend (Streamlit) ---
+streamlit
+
+# --- Data Science & Cleaning ---
+pandas
+numpy
+scikit-learn
+
+# --- Automated Modeling (For the 2-min constraint) ---
+flaml
