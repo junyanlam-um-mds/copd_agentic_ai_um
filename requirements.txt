@@ -16,6 +16,9 @@ streamlit
 pandas
 numpy
 scikit-learn
+matplotlib
+seaborn
+joblib
 
 # --- Automated Modeling (For the 2-min constraint) ---
 flaml
